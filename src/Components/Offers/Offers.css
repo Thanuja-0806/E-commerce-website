@@ -1,0 +1,114 @@
+/* .offers{
+    width: 65%;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    padding: 0px 140px;
+    margin-bottom: 150px;
+    background: linear-gradient(180deg,#fde1ff,#e1ffea22 60%);
+}
+.offers-right img{
+    width: 400px;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 10px;
+    align-items: center;
+    margin-bottom: 24px;
+ }
+ .offers-left{
+    flex:1;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+ }
+.offers-left h1{
+    color:black;
+    font-size: 60px;
+    font-weight: 400;
+}
+.offers-left p{
+    color:black;
+    font-size: 22px;
+    font-weight: 600;
+
+}
+.offers button{ 
+ width: 282px;
+ height:70px;
+ border-radius: 35px;
+    background: #222;
+    border: none;   
+    color: #fff;
+    font-size: 22px;
+    font-weight: 400;
+    cursor: pointer;
+    transition: background 0.2s;
+    margin-top: 30px;
+   
+}
+.offers-right{
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    padding-top: 50px;
+} */
+ .offers {
+    width: 75%; /* slightly wider */
+    margin: auto;
+    display: flex;
+    flex-direction: row; /* changed from column to row */
+    padding: 0px 80px; /* reduced padding for better spacing */
+    margin-bottom: 120px; /* slightly reduced bottom margin */
+    background: linear-gradient(180deg, #fde1ff, #e1ffea22 60%);
+    gap: 40px; /* spacing between left and right sections */
+}
+
+.offers-right {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 0px; /* removed top padding */
+    flex: 1;
+}
+
+.offers-right img {
+    width: 250px; /* slightly smaller */
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 0px; /* removed bottom margin */
+}
+
+.offers-left {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.offers-left h1 {
+    color: black;
+    font-size: 60px;
+    font-weight: 400;
+}
+
+.offers-left p {
+    color: black;
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.offers button {
+    width: 260px; /* slightly narrower */
+    height: 65px;
+    border-radius: 35px;
+    background: #222;
+    border: none;
+    color: #fff;
+    font-size: 22px;
+    font-weight: 400;
+    cursor: pointer;
+    transition: background 0.2s;
+    margin-top: 30px;
+} 
+

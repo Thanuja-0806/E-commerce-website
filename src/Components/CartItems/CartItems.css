@@ -1,0 +1,124 @@
+ .cartitems-container {
+  padding: 2rem;
+  background-color: #fdf6ff;
+  font-family: 'Segoe UI', sans-serif;
+  color: #333;
+}
+
+.cartitems-header h2 {
+  margin-bottom: 1rem;
+  color: #8e44ad;
+}
+
+.cartitems-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 2rem;
+}
+
+.cartitems-table th,
+.cartitems-table td {
+  padding: 1rem;
+  text-align: center;
+  border-bottom: 1px solid #ddd;
+}
+
+.carticon-product-icon {
+  width: 60px;
+  height: auto;
+  border-radius: 8px;
+}
+
+.cartitems-quantity {
+  background-color: #f0e6ff;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  font-weight: bold;
+}
+
+.cartitems-remove-icon {
+  width: 24px;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.cartitems-remove-icon:hover {
+  transform: scale(1.2);
+}
+
+.cartitems-footer {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 2rem;
+}
+
+.cartitems-summary {
+  flex: 1;
+  min-width: 280px;
+  background-color: #fff0f6;
+  padding: 1.5rem;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(200, 100, 200, 0.1);
+}
+
+.cartitems-total-item {
+  display: flex;
+  justify-content: space-between;
+  margin: 0.5rem 0;
+}
+
+.cartitems-total-item.total {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #d63384;
+}
+
+.checkout-btn {
+  margin-top: 1rem;
+  padding: 0.75rem 1.5rem;
+  background-color: #d63384;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.checkout-btn:hover {
+  background-color: #c2185b;
+}
+
+.cartitems-promocode {
+  flex: 1;
+  min-width: 280px;
+  background-color: #eaf4ff;
+  padding: 1.5rem;
+  border-radius: 10px;
+}
+
+.cartitems-promobox {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+.cartitems-promobox input {
+  flex: 1;
+  padding: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.cartitems-promobox button {
+  padding: 0.5rem 1rem;
+  background-color: #8e44ad;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.cartitems-promobox button:hover {
+  background-color: #6c3483;
+}

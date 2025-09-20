@@ -1,0 +1,88 @@
+.navbar{
+    display: flex;
+    justify-content: space-around;
+    padding: 16px ;
+    box-shadow: 0 1px 3px -2px black;
+}
+.cartimg{
+    width: 80px;
+    height: 80px;
+}
+.nav-logo{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;   
+}
+.nav-logo-img{
+    width: 40px;
+    height: 40px;
+}
+.nav-logo p{
+    font-size: 24px;
+    font-weight: bold;
+    color: #ff3f6c;
+    font-family: 'Poppins', sans-serif;
+
+}
+.nav-menu{
+    display: flex;
+    gap: 32px;
+    list-style: none;
+    align-items: center;
+    font-size: 18px;
+    font-weight: 500;
+    font-family: 'Poppins', sans-serif;
+    color: #333333;
+
+}
+.nav-menu hr{
+    border:none;
+    width:80%;
+    height:3px;
+    border-radius:10px;
+    background-color:#ff3f6c;
+    margin-top:4px;
+
+}
+.nav-login-cart{
+    display: flex;
+    gap: 16px;
+    align-items: center;
+}
+.nav-login-cart button{
+    padding: 8px 16px;
+    border: 2px solid #ff3f6c;
+    background-color: white;
+    border-radius: 75px;
+    color: #ff3f6c;
+    font-size: 16px;
+    font-weight: 500;
+    border-radius: 4px;
+    cursor: pointer;
+    font-family: 'Poppins', sans-serif;
+}
+.nav-login-cart button:active{
+    background-color: #ff3f6c;
+    color: white;
+    transition: 0.3s;
+}
+.nav-cart-count{
+    position: relative;
+    top: -10px;
+    right: 10px;
+    background-color: #ff3f6c;
+    color: white;
+    border-radius: 50%;
+    width: 22px;
+    height: 22px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top:-35px;
+    margin-left:-45px;
+    font-size: 10px;
+    font-weight: bold;
+}
+
+

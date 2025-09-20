@@ -1,0 +1,27 @@
+.related-products {
+  padding: 30px;
+  text-align: center;
+  background-color: #fff;
+  font-family: 'Arial', sans-serif;
+}
+
+.related-products h1 {
+  font-size: 24px;
+  color: #7a4fcf; /* Violet tone */
+  margin-bottom: 10px;
+}
+
+.related-products hr {
+  width: 60px;
+  height: 3px;
+  background-color: #ff69b4; /* Pink tone */
+  border: none;
+  margin: 0 auto 30px auto;
+}
+
+.related-products-item {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
